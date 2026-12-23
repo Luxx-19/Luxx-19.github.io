@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "io.github.luxx_19.twa",
-        "sha256_cert_fingerprints": ["F6:D7:92:9A:EF:FE:9D:28:AE:8D:E6:DE:63:52:0F:19:45:C9:AD:80:EC:F4:71:A2:09:38:23:83:71:05:BB:7A"]
+        "package_name": "com.kopikita.pos",
+        "sha256_cert_fingerprints": ["D7:FC:FA:DF:7E:8B:F5:0F:B7:10:88:09:B2:19:CE:CD:F4:D0:4A:C7:3B:6F:BF:22:FC:0E:E9:7D:20:67:DB:CC"]
       }
     }]
